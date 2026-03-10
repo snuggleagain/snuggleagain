@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You — Snuggle Again</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --pink:       #f7c5c5;
+      --pink-deep:  #e89fa0;
+      --pink-pale:  #fdeaea;
+      --cream:      #fff8f3;
+      --cream-dark: #f5ece3;
+      --brown:      #7a5246;
+      --brown-soft: #a8756a;
+      --white:      #ffffff;
+      --text:       #4a3530;
+      --text-soft:  #7a6560;
+      --radius-pill: 99px;
+      --radius-xl:  3rem;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: linear-gradient(160deg, #fff0f0 0%, var(--cream) 60%, #f0f7ff 100%);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* ── NAV ── */
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.25rem 2rem;
+      background: var(--white);
+      border-bottom: 2px solid var(--pink-pale);
+    }
+    .logo {
+      font-family: 'Fraunces', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--brown);
+    }
+    .logo span { color: var(--pink-deep); }
+
+    /* ── MAIN ── */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.5rem;
+    }
+
+    .card {
+      background: var(--white);
+      border: 2.5px solid var(--pink-pale);
+      border-radius: var(--radius-xl);
+      padding: 3.5rem 2.5rem;
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 16px 48px rgba(232,159,160,0.14);
+      animation: popIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.92) translateY(16px); }
+      to   { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .big-emoji {
+      font-size: 4rem;
+      margin-bottom: 1.2rem;
+      display: block;
+      animation: bounce 1s ease 0.5s both;
+    }
+
+    @keyframes bounce {
+      0%   { transform: translateY(0); }
+      40%  { transform: translateY(-12px); }
+      70%  { transform: translateY(-6px); }
+      100% { transform: translateY(0); }
+    }
+
+    h1 {
+      font-family: 'Fraunces', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--brown);
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: var(--text-soft);
+      line-height: 1.7;
+      margin-bottom: 0.75rem;
+    }
+
+    .email-note {
+      display: inline-block;
+      background: var(--pink-pale);
+      color: var(--brown);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 0.5rem 1.2rem;
+      border-radius: var(--radius-pill);
+      margin: 1rem 0 2rem;
+    }
+
+    .divider {
+      border: none;
+      border-top: 2px solid var(--pink-pale);
+      margin: 1.5rem 0;
+    }
+
+    .another-label {
+      font-size: 0.88rem;
+      color: var(--text-soft);
+      margin-bottom: 1rem;
+    }
+
+    .btn-another {
+      display: inline-block;
+      background: var(--brown);
+      color: var(--white);
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.9rem 2rem;
+      border-radius: var(--radius-pill);
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 6px 18px rgba(122,82,70,0.2);
+    }
+    .btn-another:hover {
+      background: var(--brown-soft);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(122,82,70,0.28);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--brown);
+      color: #e8d4cf;
+      text-align: center;
+      padding: 1.5rem 2rem;
+      font-size: 0.82rem;
+    }
+    footer a { color: var(--pink); text-decoration: none; }
+    .footer-logo {
+      font-family: 'Fraunces', serif;
+      font-size: 1.1rem;
+      color: var(--white);
+      margin-bottom: 0.3rem;
+    }
+
+    @media (max-width: 600px) {
+      .card { padding: 2.5rem 1.5rem; border-radius: 2rem; }
+      h1 { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Snuggle<span>Again</span></div>
+  </nav>
+
+  <main>
+    <div class="card">
+      <span class="big-emoji">🎀</span>
+      <h1>We got your photos!</h1>
+      <p class="subtitle">Thanks so much for reaching out. We'll review your Jellycat and be in touch <strong>via email as soon as possible</strong> — usually within 24 hours.</p>
+      <div class="email-note">📬 Keep an eye on your inbox (and spam, just in case!)</div>
+
+      <hr class="divider" />
+
+      <p class="another-label">Got more Jellycats to sell?</p>
+      <a href="https://snuggleagain.com/#offer" class="btn-another">Submit Another 🐰</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-logo">Snuggle Again 🐰</div>
+    <p>Questions? <a href="mailto:snuggleagain@gmail.com">snuggleagain@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
